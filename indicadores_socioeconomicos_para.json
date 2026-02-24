@@ -1,0 +1,727 @@
+[
+    {
+        "municipio": "Abaetetuba",
+        "idhm": "0,628",
+        "percentual_baixa_renda": "52,6 %"
+    },
+    {
+        "municipio": "Abel Figueiredo",
+        "idhm": "0,622",
+        "percentual_baixa_renda": "42,9 %"
+    },
+    {
+        "municipio": "Acará",
+        "idhm": "0,506",
+        "percentual_baixa_renda": "52,8 %"
+    },
+    {
+        "municipio": "Afuá",
+        "idhm": "0,489",
+        "percentual_baixa_renda": "55,3 %"
+    },
+    {
+        "municipio": "Água Azul do Norte",
+        "idhm": "0,564",
+        "percentual_baixa_renda": "43,1 %"
+    },
+    {
+        "municipio": "Alenquer",
+        "idhm": "0,564",
+        "percentual_baixa_renda": "53,4 %"
+    },
+    {
+        "municipio": "Almeirim",
+        "idhm": "0,642",
+        "percentual_baixa_renda": "47,1 %"
+    },
+    {
+        "municipio": "Altamira",
+        "idhm": "0,665",
+        "percentual_baixa_renda": "41,5 %"
+    },
+    {
+        "municipio": "Anajás",
+        "idhm": "0,484",
+        "percentual_baixa_renda": "50,9 %"
+    },
+    {
+        "municipio": "Ananindeua",
+        "idhm": "0,718",
+        "percentual_baixa_renda": "39,9 %"
+    },
+    {
+        "municipio": "Anapu",
+        "idhm": "0,548",
+        "percentual_baixa_renda": "51,4 %"
+    },
+    {
+        "municipio": "Augusto Corrêa",
+        "idhm": "0,520",
+        "percentual_baixa_renda": "58,4 %"
+    },
+    {
+        "municipio": "Aurora do Pará",
+        "idhm": "0,519",
+        "percentual_baixa_renda": "56,3 %"
+    },
+    {
+        "municipio": "Aveiro",
+        "idhm": "0,541",
+        "percentual_baixa_renda": "58 %"
+    },
+    {
+        "municipio": "Bagre",
+        "idhm": "0,471",
+        "percentual_baixa_renda": "52,9 %"
+    },
+    {
+        "municipio": "Baião",
+        "idhm": "0,578",
+        "percentual_baixa_renda": "52 %"
+    },
+    {
+        "municipio": "Bannach",
+        "idhm": "0,594",
+        "percentual_baixa_renda": "43,7 %"
+    },
+    {
+        "municipio": "Barcarena",
+        "idhm": "0,662",
+        "percentual_baixa_renda": "46,4 %"
+    },
+    {
+        "municipio": "Belém",
+        "idhm": "0,746",
+        "percentual_baixa_renda": "39 %"
+    },
+    {
+        "municipio": "Belterra",
+        "idhm": "0,588",
+        "percentual_baixa_renda": "52,1 %"
+    },
+    {
+        "municipio": "Benevides",
+        "idhm": "0,665",
+        "percentual_baixa_renda": "42,5 %"
+    },
+    {
+        "municipio": "Bom Jesus do Tocantins",
+        "idhm": "0,589",
+        "percentual_baixa_renda": "46 %"
+    },
+    {
+        "municipio": "Bonito",
+        "idhm": "0,546",
+        "percentual_baixa_renda": "51,9 %"
+    },
+    {
+        "municipio": "Bragança",
+        "idhm": "0,600",
+        "percentual_baixa_renda": "49,8 %"
+    },
+    {
+        "municipio": "Brasil Novo",
+        "idhm": "0,613",
+        "percentual_baixa_renda": "49,1 %"
+    },
+    {
+        "municipio": "Brejo Grande do Araguaia",
+        "idhm": "0,591",
+        "percentual_baixa_renda": "48,6 %"
+    },
+    {
+        "municipio": "Breu Branco",
+        "idhm": "0,568",
+        "percentual_baixa_renda": "48,8 %"
+    },
+    {
+        "municipio": "Breves",
+        "idhm": "0,503",
+        "percentual_baixa_renda": "51,3 %"
+    },
+    {
+        "municipio": "Bujaru",
+        "idhm": "0,552",
+        "percentual_baixa_renda": "53,2 %"
+    },
+    {
+        "municipio": "Cachoeira do Arari",
+        "idhm": "0,546",
+        "percentual_baixa_renda": "55,5 %"
+    },
+    {
+        "municipio": "Cachoeira do Piriá",
+        "idhm": "0,473",
+        "percentual_baixa_renda": "55,6 %"
+    },
+    {
+        "municipio": "Cametá",
+        "idhm": "0,577",
+        "percentual_baixa_renda": "55,4 %"
+    },
+    {
+        "municipio": "Canaã dos Carajás",
+        "idhm": "0,673",
+        "percentual_baixa_renda": "40,5 %"
+    },
+    {
+        "municipio": "Capanema",
+        "idhm": "0,655",
+        "percentual_baixa_renda": "47,6 %"
+    },
+    {
+        "municipio": "Capitão Poço",
+        "idhm": "0,548",
+        "percentual_baixa_renda": "54,3 %"
+    },
+    {
+        "municipio": "Castanhal",
+        "idhm": "0,673",
+        "percentual_baixa_renda": "41,9 %"
+    },
+    {
+        "municipio": "Chaves",
+        "idhm": "0,453",
+        "percentual_baixa_renda": "55,4 %"
+    },
+    {
+        "municipio": "Colares",
+        "idhm": "0,602",
+        "percentual_baixa_renda": "53,3 %"
+    },
+    {
+        "municipio": "Conceição do Araguaia",
+        "idhm": "0,640",
+        "percentual_baixa_renda": "45,6 %"
+    },
+    {
+        "municipio": "Concórdia do Pará",
+        "idhm": "0,566",
+        "percentual_baixa_renda": "49,8 %"
+    },
+    {
+        "municipio": "Cumaru do Norte",
+        "idhm": "0,550",
+        "percentual_baixa_renda": "42,1 %"
+    },
+    {
+        "municipio": "Curionópolis",
+        "idhm": "0,636",
+        "percentual_baixa_renda": "46,6 %"
+    },
+    {
+        "municipio": "Curralinho",
+        "idhm": "0,502",
+        "percentual_baixa_renda": "51,6 %"
+    },
+    {
+        "municipio": "Curuá",
+        "idhm": "0,578",
+        "percentual_baixa_renda": "53,4 %"
+    },
+    {
+        "municipio": "Curuçá",
+        "idhm": "0,582",
+        "percentual_baixa_renda": "54 %"
+    },
+    {
+        "municipio": "Dom Eliseu",
+        "idhm": "0,615",
+        "percentual_baixa_renda": "44,3 %"
+    },
+    {
+        "municipio": "Eldorado do Carajás",
+        "idhm": "0,560",
+        "percentual_baixa_renda": "47,9 %"
+    },
+    {
+        "municipio": "Faro",
+        "idhm": "0,563",
+        "percentual_baixa_renda": "52,7 %"
+    },
+    {
+        "municipio": "Floresta do Araguaia",
+        "idhm": "0,583",
+        "percentual_baixa_renda": "50,8 %"
+    },
+    {
+        "municipio": "Garrafão do Norte",
+        "idhm": "0,526",
+        "percentual_baixa_renda": "54,9 %"
+    },
+    {
+        "municipio": "Goianésia do Pará",
+        "idhm": "0,560",
+        "percentual_baixa_renda": "47,2 %"
+    },
+    {
+        "municipio": "Gurupá",
+        "idhm": "0,509",
+        "percentual_baixa_renda": "50,7 %"
+    },
+    {
+        "municipio": "Igarapé-Açu",
+        "idhm": "0,595",
+        "percentual_baixa_renda": "52,2 %"
+    },
+    {
+        "municipio": "Igarapé-Miri",
+        "idhm": "0,547",
+        "percentual_baixa_renda": "55,3 %"
+    },
+    {
+        "municipio": "Inhangapi",
+        "idhm": "0,572",
+        "percentual_baixa_renda": "49,7 %"
+    },
+    {
+        "municipio": "Ipixuna do Pará",
+        "idhm": "0,489",
+        "percentual_baixa_renda": "53,1 %"
+    },
+    {
+        "municipio": "Irituia",
+        "idhm": "0,559",
+        "percentual_baixa_renda": "53 %"
+    },
+    {
+        "municipio": "Itaituba",
+        "idhm": "0,640",
+        "percentual_baixa_renda": "43,9 %"
+    },
+    {
+        "municipio": "Itupiranga",
+        "idhm": "0,528",
+        "percentual_baixa_renda": "51,1 %"
+    },
+    {
+        "municipio": "Jacareacanga",
+        "idhm": "0,505",
+        "percentual_baixa_renda": "48,6 %"
+    },
+    {
+        "municipio": "Jacundá",
+        "idhm": "0,622",
+        "percentual_baixa_renda": "47,9 %"
+    },
+    {
+        "municipio": "Juruti",
+        "idhm": "0,592",
+        "percentual_baixa_renda": "48,5 %"
+    },
+    {
+        "municipio": "Limoeiro do Ajuru",
+        "idhm": "0,541",
+        "percentual_baixa_renda": "58,6 %"
+    },
+    {
+        "municipio": "Mãe do Rio",
+        "idhm": "0,599",
+        "percentual_baixa_renda": "46,7 %"
+    },
+    {
+        "municipio": "Magalhães Barata",
+        "idhm": "0,597",
+        "percentual_baixa_renda": "53,8 %"
+    },
+    {
+        "municipio": "Marabá",
+        "idhm": "0,668",
+        "percentual_baixa_renda": "41,3 %"
+    },
+    {
+        "municipio": "Maracanã",
+        "idhm": "0,570",
+        "percentual_baixa_renda": "54,2 %"
+    },
+    {
+        "municipio": "Marapanim",
+        "idhm": "0,609",
+        "percentual_baixa_renda": "50,4 %"
+    },
+    {
+        "municipio": "Marituba",
+        "idhm": "0,676",
+        "percentual_baixa_renda": "42,4 %"
+    },
+    {
+        "municipio": "Medicilândia",
+        "idhm": "0,582",
+        "percentual_baixa_renda": "47,6 %"
+    },
+    {
+        "municipio": "Melgaço",
+        "idhm": "0,418",
+        "percentual_baixa_renda": "55,5 %"
+    },
+    {
+        "municipio": "Mocajuba",
+        "idhm": "0,575",
+        "percentual_baixa_renda": "54,3 %"
+    },
+    {
+        "municipio": "Mocajuba",
+        "idhm": "0,575",
+        "percentual_baixa_renda": "54,3 %"
+    },
+    {
+        "municipio": "Moju",
+        "idhm": "0,547",
+        "percentual_baixa_renda": "50,2 %"
+    },
+    {
+        "municipio": "Mojuí dos Campos",
+        "idhm": null,
+        "percentual_baixa_renda": ""
+    },
+    {
+        "municipio": "Monte Alegre",
+        "idhm": "0,589",
+        "percentual_baixa_renda": "54 %"
+    },
+    {
+        "municipio": "Muaná",
+        "idhm": "0,547",
+        "percentual_baixa_renda": "52 %"
+    },
+    {
+        "municipio": "Nova Esperança do Piriá",
+        "idhm": "0,502",
+        "percentual_baixa_renda": "55,6 %"
+    },
+    {
+        "municipio": "Nova Ipixuna",
+        "idhm": "0,581",
+        "percentual_baixa_renda": "48,1 %"
+    },
+    {
+        "municipio": "Nova Timboteua",
+        "idhm": "0,609",
+        "percentual_baixa_renda": "51,4 %"
+    },
+    {
+        "municipio": "Novo Progresso",
+        "idhm": "0,673",
+        "percentual_baixa_renda": "35,2 %"
+    },
+    {
+        "municipio": "Novo Repartimento",
+        "idhm": "0,537",
+        "percentual_baixa_renda": "49,2 %"
+    },
+    {
+        "municipio": "Óbidos",
+        "idhm": "0,594",
+        "percentual_baixa_renda": "51,7 %"
+    },
+    {
+        "municipio": "Oeiras do Pará",
+        "idhm": "0,507",
+        "percentual_baixa_renda": "53,1 %"
+    },
+    {
+        "municipio": "Oriximiná",
+        "idhm": "0,623",
+        "percentual_baixa_renda": "49,4 %"
+    },
+    {
+        "municipio": "Ourém",
+        "idhm": "0,568",
+        "percentual_baixa_renda": "53,1 %"
+    },
+    {
+        "municipio": "Ourilândia do Norte",
+        "idhm": "0,624",
+        "percentual_baixa_renda": "42,4 %"
+    },
+    {
+        "municipio": "Pacajá",
+        "idhm": "0,515",
+        "percentual_baixa_renda": "55,5 %"
+    },
+    {
+        "municipio": "Palestina do Pará",
+        "idhm": "0,589",
+        "percentual_baixa_renda": "49,2 %"
+    },
+    {
+        "municipio": "Paragominas",
+        "idhm": "0,645",
+        "percentual_baixa_renda": "41,3 %"
+    },
+    {
+        "municipio": "Parauapebas",
+        "idhm": "0,715",
+        "percentual_baixa_renda": "38,5 %"
+    },
+    {
+        "municipio": "Pau D'Arco",
+        "idhm": "0,574",
+        "percentual_baixa_renda": "49,7 %"
+    },
+    {
+        "municipio": "Peixe-Boi",
+        "idhm": "0,581",
+        "percentual_baixa_renda": "54,7 %"
+    },
+    {
+        "municipio": "Piçarra",
+        "idhm": "0,563",
+        "percentual_baixa_renda": "47 %"
+    },
+    {
+        "municipio": "Placas",
+        "idhm": "0,552",
+        "percentual_baixa_renda": "51,9 %"
+    },
+    {
+        "municipio": "Ponta de Pedras",
+        "idhm": "0,562",
+        "percentual_baixa_renda": "54 %"
+    },
+    {
+        "municipio": "Portel",
+        "idhm": "0,483",
+        "percentual_baixa_renda": "51 %"
+    },
+    {
+        "municipio": "Porto de Moz",
+        "idhm": "0,503",
+        "percentual_baixa_renda": "53,7 %"
+    },
+    {
+        "municipio": "Prainha",
+        "idhm": "0,523",
+        "percentual_baixa_renda": "56,2 %"
+    },
+    {
+        "municipio": "Primavera",
+        "idhm": "0,577",
+        "percentual_baixa_renda": "54,4 %"
+    },
+    {
+        "municipio": "Quatipuru",
+        "idhm": "0,543",
+        "percentual_baixa_renda": "54,3 %"
+    },
+    {
+        "municipio": "Redenção",
+        "idhm": "0,672",
+        "percentual_baixa_renda": "38,5 %"
+    },
+    {
+        "municipio": "Rio Maria",
+        "idhm": "0,638",
+        "percentual_baixa_renda": "40,6 %"
+    },
+    {
+        "municipio": "Rondon do Pará",
+        "idhm": "0,602",
+        "percentual_baixa_renda": "46,7 %"
+    },
+    {
+        "municipio": "Rurópolis",
+        "idhm": "0,548",
+        "percentual_baixa_renda": "50,4 %"
+    },
+    {
+        "municipio": "Salinópolis",
+        "idhm": "0,647",
+        "percentual_baixa_renda": "43,3 %"
+    },
+    {
+        "municipio": "Salvaterra",
+        "idhm": "0,608",
+        "percentual_baixa_renda": "50,7 %"
+    },
+    {
+        "municipio": "Santa Bárbara do Pará",
+        "idhm": "0,627",
+        "percentual_baixa_renda": "47,5 %"
+    },
+    {
+        "municipio": "Santa Cruz do Arari",
+        "idhm": "0,557",
+        "percentual_baixa_renda": "60,5 %"
+    },
+    {
+        "municipio": "Santa Izabel do Pará",
+        "idhm": "0,659",
+        "percentual_baixa_renda": "47,2 %"
+    },
+    {
+        "municipio": "Santa Luzia do Pará",
+        "idhm": "0,546",
+        "percentual_baixa_renda": "54,9 %"
+    },
+    {
+        "municipio": "Santa Maria das Barreiras",
+        "idhm": "0,544",
+        "percentual_baixa_renda": "48,6 %"
+    },
+    {
+        "municipio": "Santa Maria do Pará",
+        "idhm": "0,598",
+        "percentual_baixa_renda": "50,6 %"
+    },
+    {
+        "municipio": "Santana do Araguaia",
+        "idhm": "0,602",
+        "percentual_baixa_renda": "44,6 %"
+    },
+    {
+        "municipio": "Santarém",
+        "idhm": "0,691",
+        "percentual_baixa_renda": "45,6 %"
+    },
+    {
+        "municipio": "Santarém Novo",
+        "idhm": "0,587",
+        "percentual_baixa_renda": "54,1 %"
+    },
+    {
+        "municipio": "Santo Antônio do Tauá",
+        "idhm": "0,632",
+        "percentual_baixa_renda": "48,1 %"
+    },
+    {
+        "municipio": "São Caetano de Odivelas",
+        "idhm": "0,585",
+        "percentual_baixa_renda": "50,5 %"
+    },
+    {
+        "municipio": "São Domingos do Araguaia",
+        "idhm": "0,594",
+        "percentual_baixa_renda": "45,8 %"
+    },
+    {
+        "municipio": "São Domingos do Capim",
+        "idhm": "0,532",
+        "percentual_baixa_renda": "54,3 %"
+    },
+    {
+        "municipio": "São Félix do Xingu",
+        "idhm": "0,594",
+        "percentual_baixa_renda": "44,8 %"
+    },
+    {
+        "municipio": "São Francisco do Pará",
+        "idhm": "0,608",
+        "percentual_baixa_renda": "48,1 %"
+    },
+    {
+        "municipio": "São Geraldo do Araguaia",
+        "idhm": "0,595",
+        "percentual_baixa_renda": "45 %"
+    },
+    {
+        "municipio": "São João da Ponta",
+        "idhm": "0,583",
+        "percentual_baixa_renda": "54,1 %"
+    },
+    {
+        "municipio": "São João de Pirabas",
+        "idhm": "0,539",
+        "percentual_baixa_renda": "54,5 %"
+    },
+    {
+        "municipio": "São João do Araguaia",
+        "idhm": "0,550",
+        "percentual_baixa_renda": "51 %"
+    },
+    {
+        "municipio": "São Miguel do Guamá",
+        "idhm": "0,591",
+        "percentual_baixa_renda": "47,2 %"
+    },
+    {
+        "municipio": "São Sebastião da Boa Vista",
+        "idhm": "0,558",
+        "percentual_baixa_renda": "53,7 %"
+    },
+    {
+        "municipio": "Sapucaia",
+        "idhm": "0,590",
+        "percentual_baixa_renda": "40,1 %"
+    },
+    {
+        "municipio": "Senador José Porfírio",
+        "idhm": "0,514",
+        "percentual_baixa_renda": "52,5 %"
+    },
+    {
+        "municipio": "Soure",
+        "idhm": "0,615",
+        "percentual_baixa_renda": "50,2 %"
+    },
+    {
+        "municipio": "Tailândia",
+        "idhm": "0,588",
+        "percentual_baixa_renda": "48,1 %"
+    },
+    {
+        "municipio": "Terra Alta",
+        "idhm": "0,605",
+        "percentual_baixa_renda": "51,4 %"
+    },
+    {
+        "municipio": "Terra Santa",
+        "idhm": "0,635",
+        "percentual_baixa_renda": "49,5 %"
+    },
+    {
+        "municipio": "Tomé-Açu",
+        "idhm": "0,586",
+        "percentual_baixa_renda": "44,4 %"
+    },
+    {
+        "municipio": "Tracuateua",
+        "idhm": "0,531",
+        "percentual_baixa_renda": "56,7 %"
+    },
+    {
+        "municipio": "Trairão",
+        "idhm": "0,562",
+        "percentual_baixa_renda": "45,4 %"
+    },
+    {
+        "municipio": "Tucumã",
+        "idhm": "0,659",
+        "percentual_baixa_renda": "38,9 %"
+    },
+    {
+        "municipio": "Tucuruí",
+        "idhm": "0,666",
+        "percentual_baixa_renda": "41,6 %"
+    },
+    {
+        "municipio": "Ulianópolis",
+        "idhm": "0,604",
+        "percentual_baixa_renda": "46,4 %"
+    },
+    {
+        "municipio": "Uruará",
+        "idhm": "0,589",
+        "percentual_baixa_renda": "43,7 %"
+    },
+    {
+        "municipio": "Vigia",
+        "idhm": "0,617",
+        "percentual_baixa_renda": "47,3 %"
+    },
+    {
+        "municipio": "Viseu",
+        "idhm": "0,515",
+        "percentual_baixa_renda": "56,3 %"
+    },
+    {
+        "municipio": "Vitória do Xingu",
+        "idhm": "0,596",
+        "percentual_baixa_renda": "53,6 %"
+    },
+    {
+        "municipio": "Xinguara",
+        "idhm": "0,646",
+        "percentual_baixa_renda": "39,4 %"
+    }
+]
